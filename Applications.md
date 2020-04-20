@@ -1,4 +1,5 @@
 List of applications using `wgpu`:
-- https://github.com/kvark/vange-rs
-- https://git.koesters.xyz/timo/nbodysim
-- https://github.com/arnfaldur/deeper
+- https://github.com/kvark/vange-rs (A Vangers game clone)
+- https://git.koesters.xyz/timo/nbodysim (Physics N-body simulation)
+- https://github.com/arnfaldur/deeper (???)
+- https://github.com/kunalmohan/dodge-game (Simple driving game)
