@@ -3,3 +3,4 @@ List of applications using `wgpu`:
 - https://git.koesters.xyz/timo/nbodysim (Physics N-body simulation)
 - https://github.com/arnfaldur/deeper (???)
 - https://github.com/kunalmohan/dodge-game (Simple driving game)
+- https://github.com/expenses/hectic-rs (Small bullet hell game)
