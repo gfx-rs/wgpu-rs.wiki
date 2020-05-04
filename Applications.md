@@ -4,3 +4,4 @@ List of applications using `wgpu`:
 - https://github.com/arnfaldur/deeper (???)
 - https://github.com/kunalmohan/dodge-game (Simple driving game)
 - https://github.com/expenses/hectic-rs (Small bullet hell game)
+- https://github.com/MatusT/vis2-molecules (Render molecular structures)
