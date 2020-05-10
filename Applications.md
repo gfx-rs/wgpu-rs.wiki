@@ -5,3 +5,4 @@ List of applications using `wgpu`:
 - https://github.com/kunalmohan/dodge-game (Simple driving game)
 - https://github.com/expenses/hectic-rs (Small bullet hell game)
 - https://github.com/MatusT/vis2-molecules (Render molecular structures)
+- https://github.com/Wumpf/blub (3D fluid simulation)
