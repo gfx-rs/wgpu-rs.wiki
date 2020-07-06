@@ -7,6 +7,7 @@ List of applications using `wgpu`:
 - https://github.com/MatusT/vis2-molecules (Render molecular structures)
 - https://github.com/Wumpf/blub (3D fluid simulation)
 - https://github.com/BVE-Reborn/bve-reborn (train simulator)
+- https://github.com/cormac-obrien/richter/pull/23 (Quake renderer)
 
 Commercial:
 - https://www.dungeonfog.com/
