@@ -9,6 +9,7 @@ List of applications using `wgpu`:
 - https://github.com/BVE-Reborn/bve-reborn (train simulator)
 - https://github.com/cormac-obrien/richter (Quake renderer)
 - https://github.com/Uriopass/Scale (society simulator)
+- https://github.com/Vurich/goeld (half life clone)
 
 Commercial:
 - https://www.dungeonfog.com/
