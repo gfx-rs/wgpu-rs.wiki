@@ -1,4 +1,25 @@
-List of applications using `wgpu`:
+Libraries that work on `wgpu`:
+
+- [wgpu_glyph](https://github.com/hecrj/wgpu_glyph) - for your text-y rendering needs
+- [coffee](https://github.com/hecrj/coffee) - a whole 2D engine
+- [iced](https://github.com/hecrj/iced) - a cross-platform GUI library
+- [rgx](https://github.com/cloudhead/rgx) - a 2D graphics library
+- [imgui-wgpu](https://github.com/Yatekii/imgui-wgpu-rs) - Dear ImGui interfacing
+- [pixels](https://github.com/parasyte/pixels) - the easiest way to create a hardware-accelerated pixel frame buffer
+- [kas](https://github.com/dhardy/kas) - toolKit Abstraction System
+- [oxidator](https://github.com/Ruddle/oxidator) - RTS game engine
+- [nannou](https://github.com/nannou-org/nannou) - a creative coding framework
+- [harmony](https://github.com/StarArawn/harmony) - a modern 2D/3D engine
+- [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
+- [terra](https://github.com/fintelia/terra) - large scale terrain renderer
+
+Libraries that have support for `wgpu:
+
+- [conrod](https://github.com/PistonDevelopers/conrod) - shader-based UI
+- [grr-2d](https://github.com/norse-rs/grr-2d) - experimental 2D renderer
+- [lyon](https://github.com/nical/lyon) - a path tessellation library
+
+Applications using `wgpu`:
 - https://github.com/kvark/vange-rs (A Vangers game clone)
 - https://git.koesters.xyz/timo/nbodysim (Physics N-body simulation)
 - https://github.com/arnfaldur/deeper (???)
@@ -11,5 +32,5 @@ List of applications using `wgpu`:
 - https://github.com/Uriopass/Scale (society simulator)
 - https://github.com/Vurich/goeld (half life clone)
 
-Commercial:
+Commercial applications:
 - https://www.dungeonfog.com/
