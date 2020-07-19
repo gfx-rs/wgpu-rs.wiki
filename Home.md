@@ -6,6 +6,6 @@ Table of Contents:
 - [[User Feedback]].
 
 Useful pages in the wgpu-core wiki:
-- [Debugging wgpu Applications](https://github.com/gfx-rs/wgpu/wiki/Debugging-wgpu-Applications)
-- [Dos and Don'ts](https://github.com/gfx-rs/wgpu/wiki/Do's-and-Dont's)
-- [List of Current Extensions](https://github.com/gfx-rs/wgpu/wiki/Extensions)
+- [Debugging wgpu Applications](https://github.com/gfx-rs/wgpu/wiki/Debugging-wgpu-Applications).
+- [Dos and Don'ts](https://github.com/gfx-rs/wgpu/wiki/Do's-and-Dont's).
+- [List of Current Extensions](https://github.com/gfx-rs/wgpu/wiki/Extensions).
