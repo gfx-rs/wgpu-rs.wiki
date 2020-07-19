@@ -3,6 +3,7 @@ Middleware Libraries that can integrate with your existing `wgpu` application:
 - [iced](https://github.com/hecrj/iced) - a cross-platform GUI library
 - [terra](https://github.com/fintelia/terra) - large scale terrain renderer
 - [wgpu_glyph](https://github.com/hecrj/wgpu_glyph) - for your text-y rendering needs
+- [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
 
 Libraries that work with `wgpu`:
 
@@ -14,7 +15,6 @@ Libraries that work with `wgpu`:
 - [oxidator](https://github.com/Ruddle/oxidator) - RTS game engine
 - [nannou](https://github.com/nannou-org/nannou) - a creative coding framework
 - [harmony](https://github.com/StarArawn/harmony) - a modern 2D/3D engine
-- [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
 
 Libraries that have support for `wgpu:
 
