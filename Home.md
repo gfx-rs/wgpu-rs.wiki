@@ -2,6 +2,7 @@ Welcome to the wgpu-rs wiki!
 
 Table of Contents:
 - [[Getting Started]] by running the examples.
+- [[Encapsulating Graphics Work]] for a pattern that helps encapsulated graphics work into libraries/modules.
 - [[Applications and Libraries]].
 - [[User Feedback]].
 
