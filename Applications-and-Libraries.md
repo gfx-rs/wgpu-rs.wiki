@@ -1,4 +1,4 @@
-Middleware Libraries that can integrate with your existing `wgpu` application:
+[[Middleware|Creating WGPU Middleware]] Libraries that can integrate with your existing `wgpu` application:
 
 - [iced](https://github.com/hecrj/iced) - a cross-platform GUI library
 - [terra](https://github.com/fintelia/terra) - large scale terrain renderer
