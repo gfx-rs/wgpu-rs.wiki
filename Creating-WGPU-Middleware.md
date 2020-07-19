@@ -14,9 +14,6 @@ This does not have to be the extent of the api, you may have more (or different)
 impl MiddlewareRenderer {
     fn new(&Device, &mut CommandEncoder, &TextureFormat, ..) -> Self;
 
-    // Optional, only needed if screen size matters
-    fn resize(&mut self, u32, u32, ..); 
-
     // Prepare for rendering, create all resources used during render, storing render data in PerFrameData
     fn prepare(&self, &mut CommandEncoder, ..) -> PerFrameData; 
 
@@ -30,9 +27,6 @@ impl MiddlewareRenderer {
 ```rust
 impl MiddlewareRenderer {
     fn new(&Device, &mut CommandEncoder,  &TextureFormat, ..) -> Self;
-
-    // Optional, only needed if screen size matters
-    fn resize(&mut self, u32, u32, ..);
 
     // Prepare for rendering, create all resources used during render, storing render data internally
     fn prepare(&mut self, &mut CommandEncoder, ..);
@@ -56,13 +50,6 @@ fn new(&Device, &mut CommandEncoder, &TextureFormat, ..) -> Self;
 ```
 
 This is where you create your renderer and set up all the static resources. Things like pipelines, buffers, or textures should be created and uploaded here. Favor accepting a `TextureFormat`, `width`, and `height` over a `SwapchainDescriptor`, as the user may not be rendering to the swapchain image.
-
-### Resize
-```rust
-fn resize(&mut self, u32, u32, ..);
-```
-
-This one is optional. If your middleware doesn't care about screen size, it it doesn't need to change any internals when the size is changed.
 
 ### Prepare
 ```rust
