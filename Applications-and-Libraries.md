@@ -1,8 +1,12 @@
-Libraries that work on `wgpu`:
+Middleware Libraries that can integrate with your existing `wgpu` application:
 
-- [wgpu_glyph](https://github.com/hecrj/wgpu_glyph) - for your text-y rendering needs
-- [coffee](https://github.com/hecrj/coffee) - a whole 2D engine
 - [iced](https://github.com/hecrj/iced) - a cross-platform GUI library
+- [terra](https://github.com/fintelia/terra) - large scale terrain renderer
+- [wgpu_glyph](https://github.com/hecrj/wgpu_glyph) - for your text-y rendering needs
+
+Libraries that work with `wgpu`:
+
+- [coffee](https://github.com/hecrj/coffee) - a whole 2D engine
 - [rgx](https://github.com/cloudhead/rgx) - a 2D graphics library
 - [imgui-wgpu](https://github.com/Yatekii/imgui-wgpu-rs) - Dear ImGui interfacing
 - [pixels](https://github.com/parasyte/pixels) - the easiest way to create a hardware-accelerated pixel frame buffer
@@ -11,7 +15,6 @@ Libraries that work on `wgpu`:
 - [nannou](https://github.com/nannou-org/nannou) - a creative coding framework
 - [harmony](https://github.com/StarArawn/harmony) - a modern 2D/3D engine
 - [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
-- [terra](https://github.com/fintelia/terra) - large scale terrain renderer
 
 Libraries that have support for `wgpu:
 
