@@ -17,7 +17,7 @@ Cloning
 When you have installed the tools above then you can clone this repository
 
 ```bash
-git clone git@github.com:gfx-rs/wgpu-rs.git
+git clone https://github.com/gfx-rs/wgpu-rs.git
 cd wgpu-rs
 ```
 
