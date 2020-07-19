@@ -1,0 +1,91 @@
+## What is Middleware
+
+Middleware is a piece of software that fits unintrusively into an existing application. In the case of wgpu, middleware is a library that uses the wgpu context that the user provides to do its work. If a library creates the wgpu adapter, device, etc for you, it isn't middleware. What I will call the "middleware pattern" is very useful for creating flexible libraries that allow the user total control over their rendering. A partial list of existing wgpu middleware is available on the [[Applications and Libraries]] page.
+
+## API Design
+
+There are two main api patterns that make up the middleware pattern, external and external render data. External Render Data is preferred as it encodes the need for `prepare` to be called before `render` directly in the api. 
+
+This does not have to be the extent of the api, you may have more (or different) arguments or more functions, but this is the jist of the core of the interactions with wgpu.
+
+### External Render Data (Recommended)
+
+```rust
+impl MiddlewareRenderer {
+    fn new(&Device, &mut CommandEncoder, &TextureFormat, ..) -> Self;
+
+    // Optional, only needed if screen size matters
+    fn resize(&mut self, u32, u32, ..); 
+
+    // Prepare for rendering, create all resources used during render, storing render data in PerFrameData
+    fn prepare(&self, &mut CommandEncoder, ..) -> PerFrameData; 
+
+    // Render using data in PerFrameData and user provided renderpass
+    fn render<'rpass>(&'rpass self, &mut RenderPass<'pass>, &'rpass PerFrameData); 
+}
+```
+
+### Internal Render Data
+
+```rust
+impl MiddlewareRenderer {
+    fn new(&Device, &mut CommandEncoder,  &TextureFormat, ..) -> Self;
+
+    // Optional, only needed if screen size matters
+    fn resize(&mut self, u32, u32, ..);
+
+    // Prepare for rendering, create all resources used during render, storing render data internally
+    fn prepare(&mut self, &mut CommandEncoder, ..);
+
+    // Render using internal data and user provided renderpass
+    fn render<'rpass>(&'rpass mut self, &mut RenderPass<'pass>);
+}
+```
+
+## Functions
+
+The goal of this api is to use a fewest possible render-passes as possible. Reducing render-passes is a very important for lower end hardware. These GPUs use a method called "tiled rendering" where there is significant cost to ending a render-pass.
+
+Additionally, where possible, the api should take a reference to a command encoder rather than creating one itself. This allows them to be used in multiple places in the user's program. While they aren't the most expensive thing, vendors generally recommend to keep the count as low as is reasonably possible. 
+
+Middleware should not call `queue.submit` unless _absolutely_ necessary. It is an extremely expensive function and should only be called once per frame. If the middleware generates a CommandBuffer, hand that buffer back to the user to submit themselves.
+
+### New
+```rust
+fn new(&Device, &mut CommandEncoder, &TextureFormat, ..) -> Self;
+```
+
+This is where you create your renderer and set up all the static resources. Things like pipelines, buffers, or textures should be created and uploaded here. Favor accepting a `TextureFormat`, `width`, and `height` over a `SwapchainDescriptor`, as the user may not be rendering to the swapchain image.
+
+### Resize
+```rust
+fn resize(&mut self, u32, u32, ..);
+```
+
+This one is optional. If your middleware doesn't care about screen size, it it doesn't need to change any internals when the size is changed.
+
+### Prepare
+```rust
+fn prepare(&self, &mut CommandEncoder, ..) -> PerFrameData; 
+fn prepare(&mut self, &mut CommandEncoder, ..);
+```
+
+The split between prepare and render is extremely important. Because render-passes need all data they use to last as long as they do, all resources that are going to be used in the render-pass need to be created ahead of time. By having a prepare function that gets everything ready ahead of time, the data (stored in either `self` or `PerFrameData`) will live the right amount of time. This also allows the user to control where exactly they want your middleware to do its work.
+
+While both methods are valid, having external data is a way to encode the need for `prepare` to be called before `render` directly in the api. This makes it harder to use the api improperly.
+
+### Render
+```rust
+fn render<'rpass>(&'rpass self, &mut RenderPass<'pass>, &'rpass PerFrameData); 
+fn render<'rpass>(&'rpass mut self, &mut RenderPass<'pass>);
+```
+
+This is where the magic happens! Using the render data created during `prepare`, render everything using the provided render-pass. All data is guaranteed to live long enough by the lifetimes.
+
+## Multiple Render Targets
+
+If your piece of middleware has to render to multiple targets, it is pretty unavoidable to have multiple render targets. As much as is possible, this pattern should be used as a guideline for the design of your api, but it doesn't work for every possible piece of middleware out there.
+
+## Sample Middleware
+
+Todo...
