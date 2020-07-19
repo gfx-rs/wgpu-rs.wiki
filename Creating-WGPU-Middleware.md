@@ -82,6 +82,8 @@ fn render<'rpass>(&'rpass mut self, &mut RenderPass<'pass>);
 
 This is where the magic happens! Using the render data created during `prepare`, render everything using the provided render-pass. All data is guaranteed to live long enough by the lifetimes.
 
+Note that the `&mut` on the render-pass is not the same lifetime. It is general advice that `&mut 'a Thing<'a>` is always wrong, but specifically we want to say that things are going to be flowing into the render-pass, not that our borrow of the render-pass needs to last as long as the render-pass does.
+
 ## Multiple Render Targets
 
 If your piece of middleware has to render to multiple targets, it is pretty unavoidable to have multiple render targets. As much as is possible, this pattern should be used as a guideline for the design of your api, but it doesn't work for every possible piece of middleware out there.
