@@ -16,10 +16,10 @@ This does not have to be the extent of the api, you may have more (or different)
 
 ```rust
 impl MiddlewareRenderer {
-    fn new(&Device, &mut CommandEncoder, &TextureFormat, ..) -> Self;
+    fn new(&Device, &TextureFormat, ..) -> Self;
 
     // Prepare for rendering, create all resources used during render, storing render data in PerFrameData
-    fn prepare(&self, &mut CommandEncoder, ..) -> PerFrameData; 
+    fn prepare(&self, ..) -> PerFrameData; 
 
     // Render using data in PerFrameData and user provided renderpass
     fn render<'rpass>(&'rpass self, &mut RenderPass<'pass>, &'rpass PerFrameData); 
@@ -30,10 +30,10 @@ impl MiddlewareRenderer {
 
 ```rust
 impl MiddlewareRenderer {
-    fn new(&Device, &mut CommandEncoder,  &TextureFormat, ..) -> Self;
+    fn new(&Device, &TextureFormat, ..) -> Self;
 
     // Prepare for rendering, create all resources used during render, storing render data internally
-    fn prepare(&mut self, &mut CommandEncoder, ..);
+    fn prepare(&mut self, ..);
 
     // Render using internal data and user provided renderpass
     fn render<'rpass>(&'rpass mut self, &mut RenderPass<'pass>);
@@ -44,21 +44,19 @@ impl MiddlewareRenderer {
 
 The goal of this api is to use a fewest possible render passes as possible. Reducing render passes is a very important for lower end hardware. These GPUs use a method called "tiled rendering" where there is significant cost to ending a render pass.
 
-Additionally, where possible, the api should take a reference to a command encoder rather than creating one itself. This allows them to be used in multiple places in the user's program. While they aren't the most expensive thing, vendors generally recommend to keep the count as low as is reasonably possible. 
-
 Middleware should not call `queue.submit` unless _absolutely_ necessary. It is an extremely expensive function and should only be called once per frame. If the middleware generates a CommandBuffer, hand that buffer back to the user to submit themselves.
 
 ### New
 ```rust
-fn new(&Device, &mut CommandEncoder, &TextureFormat, ..) -> Self;
+fn new(&Device, &TextureFormat, ..) -> Self;
 ```
 
 This is where you create your renderer and set up all the static resources. Things like pipelines, buffers, or textures should be created and uploaded here. Favor accepting a `TextureFormat`, `width`, and `height` over a `SwapchainDescriptor`, as the user may not be rendering to the swapchain image.
 
 ### Prepare
 ```rust
-fn prepare(&self, &mut CommandEncoder, ..) -> PerFrameData; 
-fn prepare(&mut self, &mut CommandEncoder, ..);
+fn prepare(&self, ..) -> PerFrameData; 
+fn prepare(&mut self, ..);
 ```
 
 The split between prepare and render is extremely important. Because render passes need all data they use to last as long as they do, all resources that are going to be used in the render pass need to be created ahead of time. By having a prepare function that gets everything ready ahead of time, the data (stored in either `self` or `PerFrameData`) will live the right amount of time. This also allows the user to control where exactly they want your middleware to do its work.
