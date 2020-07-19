@@ -1,6 +1,6 @@
 Whether you are designing a library to be used by others or modularizing your code, it is important to be able to encapsulate graphics code in a way that offers the user code as much flexibility as possible.
 
-The following pattern I call the "middleware pattern" and works well both in separate libraries and just modules.
+The following pattern I call the "middleware pattern" and works well both in separate libraries and just regular modules.
 
 ## Middleware Libraries
 
