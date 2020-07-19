@@ -1,6 +1,10 @@
-## What is Middleware
+Whether you are designing a library to be used by others or modularizing your code, it is important to be able to encapsulate graphics code in a way that offers the user code as much flexibility as possible.
 
-Middleware is a piece of software that fits unintrusively into an existing application. In the case of wgpu, middleware is a library that uses the wgpu context that the user provides to do its work. If a library creates the wgpu adapter, device, etc for you, it isn't middleware. What I will call the "middleware pattern" is very useful for creating flexible libraries that allow the user total control over their rendering. A partial list of existing wgpu middleware is available on the [[Applications and Libraries]] page.
+The following pattern I call the "middleware pattern" and works well both in separate libraries and just modules.
+
+## Middleware Libraries
+
+Middleware is a piece of software that fits unintrusively into an existing application, giving some extra functionality. In the case of wgpu, middleware is a library that uses the wgpu context that the user provides to do its work. If a library creates the wgpu adapter, device, etc for you, it isn't middleware, but would more likely be called a framework. A partial list of existing wgpu middleware is available on the [[Applications and Libraries]] page.
 
 ## API Design
 
@@ -38,7 +42,7 @@ impl MiddlewareRenderer {
 
 ## Functions
 
-The goal of this api is to use a fewest possible render-passes as possible. Reducing render-passes is a very important for lower end hardware. These GPUs use a method called "tiled rendering" where there is significant cost to ending a render-pass.
+The goal of this api is to use a fewest possible render passes as possible. Reducing render passes is a very important for lower end hardware. These GPUs use a method called "tiled rendering" where there is significant cost to ending a render pass.
 
 Additionally, where possible, the api should take a reference to a command encoder rather than creating one itself. This allows them to be used in multiple places in the user's program. While they aren't the most expensive thing, vendors generally recommend to keep the count as low as is reasonably possible. 
 
@@ -57,7 +61,7 @@ fn prepare(&self, &mut CommandEncoder, ..) -> PerFrameData;
 fn prepare(&mut self, &mut CommandEncoder, ..);
 ```
 
-The split between prepare and render is extremely important. Because render-passes need all data they use to last as long as they do, all resources that are going to be used in the render-pass need to be created ahead of time. By having a prepare function that gets everything ready ahead of time, the data (stored in either `self` or `PerFrameData`) will live the right amount of time. This also allows the user to control where exactly they want your middleware to do its work.
+The split between prepare and render is extremely important. Because render passes need all data they use to last as long as they do, all resources that are going to be used in the render pass need to be created ahead of time. By having a prepare function that gets everything ready ahead of time, the data (stored in either `self` or `PerFrameData`) will live the right amount of time. This also allows the user to control where exactly they want your middleware to do its work.
 
 While both methods are valid, having external data is a way to encode the need for `prepare` to be called before `render` directly in the api. This makes it harder to use the api improperly.
 
@@ -67,9 +71,9 @@ fn render<'rpass>(&'rpass self, &mut RenderPass<'pass>, &'rpass PerFrameData);
 fn render<'rpass>(&'rpass mut self, &mut RenderPass<'pass>);
 ```
 
-This is where the magic happens! Using the render data created during `prepare`, render everything using the provided render-pass. All data is guaranteed to live long enough by the lifetimes.
+This is where the magic happens! Using the render data created during `prepare`, render everything using the provided render pass. All data is guaranteed to live long enough by the lifetimes.
 
-Note that the `&mut` on the render-pass is not the same lifetime. It is general advice that `&mut 'a Thing<'a>` is always wrong, but specifically we want to say that things are going to be flowing into the render-pass, not that our borrow of the render-pass needs to last as long as the render-pass does.
+Note that the `&mut` on the render pass is not the same lifetime. It is general advice that `&mut 'a Thing<'a>` is always wrong, but specifically we want to say that things are going to be flowing into the render pass, not that our borrow of the render pass needs to last as long as the render pass does.
 
 ## Multiple Render Targets
 
