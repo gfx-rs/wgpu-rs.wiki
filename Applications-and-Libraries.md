@@ -1,3 +1,7 @@
+Learning materials:
+- [Learn wgpu tutorial](https://github.com/sotrh/learn-wgpu)
+- [Draw you a triangle for great good](https://github.com/dwbrite/wgpu-rendering-project/wiki/Draw-You-a-Triangle-for-Great-Good)
+
 [[Middleware|Encapsulating Graphics Work#middleware-libraries]] Libraries that can integrate with your existing `wgpu` application:
 
 - [iced](https://github.com/hecrj/iced) - a cross-platform GUI library
