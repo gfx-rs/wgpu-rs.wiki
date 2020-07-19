@@ -4,7 +4,7 @@ Middleware is a piece of software that fits unintrusively into an existing appli
 
 ## API Design
 
-There are two main api patterns that make up the middleware pattern, external and external render data. External Render Data is preferred as it encodes the need for `prepare` to be called before `render` directly in the api. 
+There are two main api patterns that make up the middleware pattern, external and internal render data. External Render Data is preferred as it encodes the need for `prepare` to be called before `render` directly in the api. 
 
 This does not have to be the extent of the api, you may have more (or different) arguments or more functions, but this is the jist of the core of the interactions with wgpu.
 
