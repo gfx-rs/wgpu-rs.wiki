@@ -19,6 +19,7 @@ Libraries that work with `wgpu`:
 - [oxidator](https://github.com/Ruddle/oxidator) - RTS game engine
 - [nannou](https://github.com/nannou-org/nannou) - a creative coding framework
 - [harmony](https://github.com/StarArawn/harmony) - a modern 2D/3D engine
+- [brawlib](https://github.com/rukai/brawllib_rs) (brawl file parser)
 
 Libraries that have support for `wgpu:
 
