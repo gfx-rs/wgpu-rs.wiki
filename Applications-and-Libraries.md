@@ -40,6 +40,7 @@ Applications using `wgpu`:
 - https://github.com/Uriopass/Scale (society simulator)
 - https://github.com/Vurich/goeld (half life clone)
 - https://github.com/paulkernfeld/glx (city renderer)
+- https://github.com/JMS55/sandbox (falling sand game)
 
 Commercial applications:
 - https://www.dungeonfog.com/
