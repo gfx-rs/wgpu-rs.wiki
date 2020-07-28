@@ -8,6 +8,7 @@ Learning materials:
 - [terra](https://github.com/fintelia/terra) - large scale terrain renderer
 - [wgpu_glyph](https://github.com/hecrj/wgpu_glyph) - for your text-y rendering needs
 - [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
+- [ReUI](https://github.com/lain-dono/reui) - Renderer for User Interface
 
 Libraries that work with `wgpu`:
 
