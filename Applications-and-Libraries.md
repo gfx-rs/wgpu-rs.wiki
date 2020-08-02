@@ -42,6 +42,7 @@ Applications using `wgpu`:
 - https://github.com/Vurich/goeld (half life clone)
 - https://github.com/paulkernfeld/glx (city renderer)
 - https://github.com/JMS55/sandbox (falling sand game)
+- https://github.com/PolyMeilex/Neothesia (midi visualizer)
 
 Commercial applications:
 - https://www.dungeonfog.com/
