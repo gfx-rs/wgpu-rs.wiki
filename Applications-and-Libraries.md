@@ -22,7 +22,7 @@ Libraries that work with `wgpu`:
 - [harmony](https://github.com/StarArawn/harmony) - a modern 2D/3D engine
 - [brawlib](https://github.com/rukai/brawllib_rs) - brawl file parser
 
-Libraries that have support for `wgpu:
+Libraries that have support for `wgpu`:
 
 - [conrod](https://github.com/PistonDevelopers/conrod) - shader-based UI
 - [grr-2d](https://github.com/norse-rs/grr-2d) - experimental 2D renderer
