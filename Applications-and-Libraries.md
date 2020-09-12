@@ -12,6 +12,7 @@ Runtimes:
 - [wgpu_glyph](https://github.com/hecrj/wgpu_glyph) - for your text-y rendering needs
 - [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
 - [ReUI](https://github.com/lain-dono/reui) - Renderer for User Interface
+- [emu](https://github.com/calebwin/emu) - a GPGPU compute library
 
 Libraries that work with `wgpu`:
 
@@ -24,7 +25,6 @@ Libraries that work with `wgpu`:
 - [nannou](https://github.com/nannou-org/nannou) - a creative coding framework
 - [harmony](https://github.com/StarArawn/harmony) - a modern 2D/3D engine
 - [brawlib](https://github.com/rukai/brawllib_rs) - brawl file parser
-- [emu](https://github.com/calebwin/emu) - a GPGPU compute library
 
 Libraries that have support for `wgpu`:
 
