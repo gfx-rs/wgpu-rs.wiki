@@ -48,6 +48,7 @@ Applications using `wgpu`:
 - https://github.com/paulkernfeld/glx (city renderer)
 - https://github.com/JMS55/sandbox (falling sand game)
 - https://github.com/PolyMeilex/Neothesia (midi visualizer)
+- https://github.com/antonok-edm/ampli-Fe (cross-platform VST2 plugin UI)
 
 Commercial applications:
 - https://www.dungeonfog.com/
