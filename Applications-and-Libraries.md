@@ -13,6 +13,7 @@ Runtimes:
 - [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
 - [ReUI](https://github.com/lain-dono/reui) - Renderer for User Interface
 - [emu](https://github.com/calebwin/emu) - a GPGPU compute library
+- [riddle](https://github.com/vickles/riddle) - an SDL-like native library
 
 Libraries that work with `wgpu`:
 
