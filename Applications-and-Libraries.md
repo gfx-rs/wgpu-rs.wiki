@@ -13,7 +13,6 @@ Runtimes:
 - [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
 - [ReUI](https://github.com/lain-dono/reui) - Renderer for User Interface
 - [emu](https://github.com/calebwin/emu) - a GPGPU compute library
-- [riddle](https://github.com/vickles/riddle) - an SDL-like native library
 
 Libraries that work with `wgpu`:
 
@@ -26,12 +25,14 @@ Libraries that work with `wgpu`:
 - [nannou](https://github.com/nannou-org/nannou) - a creative coding framework
 - [harmony](https://github.com/StarArawn/harmony) - a modern 2D/3D engine
 - [brawlib](https://github.com/rukai/brawllib_rs) - brawl file parser
+- [riddle](https://github.com/vickles/riddle) - an SDL-like native library
 
 Libraries that have support for `wgpu`:
 
 - [conrod](https://github.com/PistonDevelopers/conrod) - shader-based UI
 - [grr-2d](https://github.com/norse-rs/grr-2d) - experimental 2D renderer
 - [lyon](https://github.com/nical/lyon) - a path tessellation library
+- [thyme](https://github.com/Grokmoo/thyme) - theme-able immediate mode GUI
 
 Applications using `wgpu`:
 - https://github.com/kvark/vange-rs (A Vangers game clone)
