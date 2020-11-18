@@ -26,6 +26,7 @@ Libraries that work with `wgpu`:
 - [harmony](https://github.com/StarArawn/harmony) - a modern 2D/3D engine
 - [brawlib](https://github.com/rukai/brawllib_rs) - brawl file parser
 - [riddle](https://github.com/vickles/riddle) - an SDL-like native library
+- [dotrix](https://github.com/lowenware/dotrix) - 3D game engine for the "Mystic Game"
 
 Libraries that have support for `wgpu`:
 
