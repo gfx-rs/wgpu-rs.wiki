@@ -52,6 +52,7 @@ Applications using `wgpu`:
 - https://github.com/PolyMeilex/Neothesia (midi visualizer)
 - https://github.com/antonok-edm/ampli-Fe (cross-platform VST2 plugin UI)
 - https://github.com/Uriopass/Egregoria (society simulator)
+- https://github.com/khuttun/labyrinth (labyrinth marble game)
 
 Commercial applications:
 - https://www.dungeonfog.com/
