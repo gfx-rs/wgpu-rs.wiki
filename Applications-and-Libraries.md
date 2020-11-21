@@ -27,6 +27,7 @@ Libraries that work with `wgpu`:
 - [brawlib](https://github.com/rukai/brawllib_rs) - brawl file parser
 - [riddle](https://github.com/vickles/riddle) - an SDL-like native library
 - [dotrix](https://github.com/lowenware/dotrix) - 3D game engine for the "Mystic Game"
+- [rend3](https://github.com/BVE-Reborn/rend3) - easy 3D library
 
 Libraries that have support for `wgpu`:
 
