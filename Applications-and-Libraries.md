@@ -55,6 +55,7 @@ Applications using `wgpu`:
 - https://github.com/Uriopass/Egregoria (society simulator)
 - https://github.com/khuttun/labyrinth (labyrinth marble game)
 - https://github.com/Yatekii/sailor (Sailing navigation app)
+- https://github.com/sajattack/wgputris (wgpu tetris clone)
 
 Commercial applications:
 - https://www.dungeonfog.com/
