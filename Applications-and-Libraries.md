@@ -56,6 +56,7 @@ Applications using `wgpu`:
 - https://github.com/khuttun/labyrinth (labyrinth marble game)
 - https://github.com/Yatekii/sailor (Open Street Map renderer)
 - https://github.com/sajattack/wgputris (wgpu tetris clone)
+- https://github.com/infinitesnow/kaleidoscope (?)
 
 Commercial applications:
 - https://www.dungeonfog.com/
