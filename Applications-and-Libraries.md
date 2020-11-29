@@ -57,6 +57,7 @@ Applications using `wgpu`:
 - https://github.com/Yatekii/sailor (Open Street Map renderer)
 - https://github.com/sajattack/wgputris (wgpu tetris clone)
 - https://github.com/infinitesnow/kaleidoscope (?)
+- https://github.com/ruffle-rs/ruffle (Flash player)
 
 Commercial applications:
 - https://www.dungeonfog.com/
