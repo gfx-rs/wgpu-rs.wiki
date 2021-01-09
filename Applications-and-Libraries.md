@@ -13,7 +13,6 @@ Runtimes:
 - [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
 - [ReUI](https://github.com/lain-dono/reui) - Renderer for User Interface
 - [emu](https://github.com/calebwin/emu) - a GPGPU compute library
-- [egui](https://github.com/emilk/egui) - pure Rust UI library
 
 Libraries that work with `wgpu`:
 
@@ -36,6 +35,7 @@ Libraries that have support for `wgpu`:
 - [grr-2d](https://github.com/norse-rs/grr-2d) - experimental 2D renderer
 - [lyon](https://github.com/nical/lyon) - a path tessellation library
 - [thyme](https://github.com/Grokmoo/thyme) - theme-able immediate mode GUI
+- [egui](https://github.com/emilk/egui) - pure Rust UI library
 
 Applications using `wgpu`:
 - https://github.com/kvark/vange-rs (A Vangers game clone)
