@@ -13,6 +13,7 @@ Runtimes:
 - [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
 - [ReUI](https://github.com/lain-dono/reui) - Renderer for User Interface
 - [emu](https://github.com/calebwin/emu) - a GPGPU compute library
+- [egui](https://github.com/emilk/egui) - pure Rust UI library
 
 Libraries that work with `wgpu`:
 
