@@ -34,7 +34,7 @@ Create an `index.html` file in `target/generated` directory and add the followin
   </head>
   <body>
     <script type="module">
-      import init from "./hello-triangle.js";
+      import init from "./hello-triangle.js"; <!-- Change this file to the name of the example you are using -->
       init();
     </script>
   </body>
@@ -60,7 +60,7 @@ Then, create an `index.html` file in `target/generated` directory and add the fo
 <body>
   <script src="./spirv_cross_wrapper_glsl.js"></script>
   <script type="module">
-    import init from "./hello-triangle.js";
+    import init from "./hello-triangle.js"; <!-- Change this file to the name of the example you are using -->
     window.addEventListener("load", () => {
       const module = window.sc_internal_wrapper().then(module => {
         window.sc_internal = module;
@@ -77,6 +77,6 @@ Then, create an `index.html` file in `target/generated` directory and add the fo
 
 Now run a web server locally inside the `target/generated` directory to see the `hello-triangle` in the browser. Examples of servers are rust's
 [`simple-http-server target/generated`](https://crates.io/crates/simple-http-server),
-[`miniserve target/generated`](https://crates.io/crates/miniserve),  or other languages
+[`miniserve target/generated`](https://crates.io/crates/miniserve), or other languages
 `ruby -run -e httpd -p 8000 target/generated`.
 Python's debug server (`python -m http.server target/generated`) may have issues with MIME types causing failures.
