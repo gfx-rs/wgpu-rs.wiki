@@ -1,4 +1,4 @@
-Running on the web is still work-in-progress. As of 2021-01-23, you need to enable experimental flags on your browser to use WebGPU. Check browser implementation status on [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
+Running on the web is still work-in-progress. As of 2021-01-23, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
 
 To use WebGL, the following changes to your code must be made:
  - When creating an instance and enumerating adapters, you must use `wgpu::BackendBit::all()`.
