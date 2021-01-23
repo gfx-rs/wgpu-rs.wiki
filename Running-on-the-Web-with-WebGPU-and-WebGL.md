@@ -1,10 +1,16 @@
-Running on the web is still work-in-progress. As of 2021-01-23, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
+Running on the web is still work-in-progress. The WebGL backend is still experimental and is missing many features and WebGPU support in browsers is only available in nightly browsers.
+
+#### WebGPU Support
+
+As of 2021-01-23, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
+
+#### WebGL Code Changes
 
 To use WebGL, the following changes to your code must be made:
  - When creating an instance and enumerating adapters, you must use `wgpu::BackendBit::all()`.
  - Enable the `webgl` feature of wgpu.
 
-## Compiling
+## Compiling for WASM
 
 To run examples on the `wasm32-unknown-unknown` target, first build the example as usual, then run `wasm-bindgen`:
 
