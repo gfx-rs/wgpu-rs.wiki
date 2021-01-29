@@ -40,7 +40,7 @@ Create an `index.html` file in `target/generated` directory and add the followin
   </head>
   <body>
     <script type="module">
-      import init from "./hello-triangle.js"; <!-- Change this file to the name of the example you are using -->
+      import init from "./hello-triangle.js"; // Change this file to the name of the example you are using
       init();
     </script>
   </body>
