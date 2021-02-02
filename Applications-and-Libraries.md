@@ -59,6 +59,7 @@ Applications using `wgpu`:
 - https://github.com/sajattack/wgputris (wgpu tetris clone)
 - https://github.com/infinitesnow/kaleidoscope (?)
 - https://github.com/ruffle-rs/ruffle (Flash player)
+- https://github.com/expenses/cheese (game about mice), also [on itch.io](https://expenses.itch.io/cheese)
 
 Commercial applications:
 - https://www.dungeonfog.com/
