@@ -47,7 +47,7 @@ Applications using `wgpu`:
 - https://github.com/Wumpf/blub (3D fluid simulation)
 - https://github.com/BVE-Reborn/bve-reborn (train simulator)
 - https://github.com/cormac-obrien/richter (Quake renderer)
-- https://github.com/Uriopass/Scale (society simulator)
+- https://github.com/Uriopass/Egregoria (society simulator)
 - https://github.com/Vurich/goeld (half life clone)
 - https://github.com/paulkernfeld/glx (city renderer)
 - https://github.com/JMS55/sandbox (falling sand game)
