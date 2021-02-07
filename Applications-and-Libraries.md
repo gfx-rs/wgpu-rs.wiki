@@ -63,4 +63,7 @@ Applications using `wgpu`:
 - https://github.com/expenses/cheese (game about mice), also [on itch.io](https://expenses.itch.io/cheese)
 
 Commercial applications:
-- https://www.dungeonfog.com/
+- ~~https://www.dungeonfog.com/~~
+
+Other interesting projects:
+- https://www.mattkeeter.com/projects/rayray/ (ray-tracer with wgpu-native on Zig)
