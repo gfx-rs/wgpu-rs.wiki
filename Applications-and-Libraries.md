@@ -41,7 +41,7 @@ Libraries that have support for `wgpu`:
 Applications using `wgpu`:
 - https://github.com/kvark/vange-rs (A Vangers game clone)
 - https://git.koesters.xyz/timo/nbodysim (Physics N-body simulation)
-- https://github.com/arnfaldur/deeper (???)
+- https://github.com/arnfaldur/deeper (rogue-like game and engine)
 - https://github.com/kunalmohan/dodge-game (Simple driving game)
 - https://github.com/expenses/hectic-rs (Small bullet hell game)
 - https://github.com/MatusT/vis2-molecules (Render molecular structures)
