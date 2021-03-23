@@ -22,7 +22,8 @@ git checkout upstream/gecko
 cargo install -f wasm-bindgen-cli --version 0.2.72
 
 # Build with the wasm target
-RUSTFLAGS=--cfg=web_sys_unstable_apis cargo build --target wasm32-unknown-unknown --example hello-triangle
+# Since "cross" is enabled by default but useful for this target, we disable default features
+RUSTFLAGS=--cfg=web_sys_unstable_apis cargo build --no-default-features --target wasm32-unknown-unknown --example hello-triangle
 
 # Generate bindings in a `target/generated` directory for the hello-triangle example
 wasm-bindgen --out-dir target/generated --web target/wasm32-unknown-unknown/debug/examples/hello-triangle.wasm
