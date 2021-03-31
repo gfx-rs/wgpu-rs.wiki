@@ -3,7 +3,7 @@ Learning materials:
 - [Draw you a triangle for great good](https://github.com/dwbrite/wgpu-rendering-project/wiki/Draw-You-a-Triangle-for-Great-Good)
 
 Runtimes:
-- [Deno-wgpu](https://github.com/chances/deno-wgpu)
+- [Deno-wgpu](https://github.com/chances/deno-wgpu) (now upstreamed to Deno)
 
 [[Middleware|Encapsulating Graphics Work#middleware-libraries]] Libraries that can integrate with your existing `wgpu` application:
 
