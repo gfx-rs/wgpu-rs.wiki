@@ -37,6 +37,7 @@ Libraries that have support for `wgpu`:
 - [lyon](https://github.com/nical/lyon) - a path tessellation library
 - [thyme](https://github.com/Grokmoo/thyme) - theme-able immediate mode GUI
 - [egui](https://github.com/emilk/egui) - pure Rust UI library
+- [femtovg](https://github.com/adamnemecek/femtovg] - a 2D rendering library
 
 Applications using `wgpu`:
 - https://github.com/kvark/vange-rs (A Vangers game clone)
