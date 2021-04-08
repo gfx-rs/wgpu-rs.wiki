@@ -62,6 +62,7 @@ Applications using `wgpu`:
 - https://github.com/ruffle-rs/ruffle (Flash player)
 - https://github.com/expenses/cheese (game about mice), also [on itch.io](https://expenses.itch.io/cheese)
 - https://github.com/Technici4n/voxel-rs (minecraft clone)
+- https://github.com/adamnemecek/shadertoy (shadertoy)
 
 Commercial applications:
 - ~~https://www.dungeonfog.com/~~
