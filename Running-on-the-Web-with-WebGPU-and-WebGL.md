@@ -19,7 +19,7 @@ To run examples on the `wasm32-unknown-unknown` target, first build the example 
 git checkout upstream/gecko
 
 # Install or update wasm-bindgen-cli
-cargo install -f wasm-bindgen-cli --version 0.2.72
+cargo install -f wasm-bindgen-cli --version 0.2.73
 
 # Build with the wasm target
 # Since "cross" is enabled by default but useful for this target, we disable default features
