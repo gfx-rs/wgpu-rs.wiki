@@ -65,6 +65,7 @@ Applications using `wgpu`:
 - https://github.com/Technici4n/voxel-rs (minecraft clone)
 - https://github.com/adamnemecek/shadertoy (shadertoy)
 - https://github.com/dskart/rustcraft (another minecraft clone)
+- https://ldjam.com/events/ludum-dare/48/depth-first-search (space dogfighting game)
 
 Commercial applications:
 - ~~https://www.dungeonfog.com/~~
