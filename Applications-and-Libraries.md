@@ -66,6 +66,7 @@ Applications using `wgpu`:
 - https://github.com/adamnemecek/shadertoy (shadertoy)
 - https://github.com/dskart/rustcraft (another minecraft clone)
 - https://ldjam.com/events/ludum-dare/48/depth-first-search (space dogfighting game)
+- https://github.com/niklaskorz/linon/ (non-linear ray casting)
 
 Commercial applications:
 - ~~https://www.dungeonfog.com/~~
