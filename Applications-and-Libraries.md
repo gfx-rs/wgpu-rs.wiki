@@ -40,6 +40,7 @@ Libraries that have support for `wgpu`:
 - [femtovg](https://github.com/adamnemecek/femtovg) - a 2D rendering library
 
 Applications using `wgpu`:
+- https://github.com/dskart/rustcraft (A simple Minecraft like engine)
 - https://github.com/kvark/vange-rs (A Vangers game clone)
 - https://git.koesters.xyz/timo/nbodysim (Physics N-body simulation)
 - https://github.com/arnfaldur/deeper (rogue-like game and engine)
